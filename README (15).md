@@ -119,13 +119,16 @@ Chọn gói Free của Cloudflare
 
 - Cloudflare sẽ cung cấp 02 nameserver (dạng `xxx.ns.cloudflare.com`). Ghi lại 02 giá trị này.
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/bbc25c3c-fbea-437d-bd0a-ae1b0219e10c" />
+
 Cloudflare cung cấp hai nameserver
 
 - Đăng nhập trang quản lý của nhà đăng ký tên miền `vantaik59.click`, tìm mục **Nameserver / DNS**, chọn **Custom nameserver** và thay bằng 02 nameserver của Cloudflare.
 
-Đổi nameserver tại nhà đăng ký tên miền
 
 - Quay lại Cloudflare, bấm **Check nameservers now**, chờ trạng thái chuyển sang **Active**.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/9c278202-020a-4527-8d0a-bafc2b6d0f40" />
 
 Tên miền ở trạng thái Active trên Cloudflare
 
@@ -194,15 +197,15 @@ Khởi động trình cài đặt Ubuntu Server
 
 - Chọn ngôn ngữ **English**, bàn phím giữ mặc định.
 
-Chọn ngôn ngữ và bàn phím
 
 - Chọn **Ubuntu Server**, giữ nguyên cấu hình mạng (DHCP), bỏ qua proxy, giữ mirror mặc định.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/eb863794-8f28-400c-8b53-c4e891d363fb" />
 
 Cấu hình mạng và mirror khi cài đặt
 
 - Chọn **Use an entire disk** cho cấu hình ổ đĩa và xác nhận **Done → Continue**.
 
-Cấu hình ổ đĩa khi cài đặt Ubuntu
 
 - Điền thông tin tài khoản:
 
@@ -214,13 +217,16 @@ Cấu hình ổ đĩa khi cài đặt Ubuntu
 
   - Password: đặt mật khẩu của bạn.
 
+<img width="1917" height="1076" alt="image" src="https://github.com/user-attachments/assets/0a452dfb-26e8-4dca-9af4-6eaee045f608" />
+
 Thiết lập tài khoản người dùng Ubuntu
 
 - Ở bước **SSH Setup**, tích chọn **Install OpenSSH server** để có thể điều khiển máy ảo từ CMD trên Windows.
 
-Chọn cài đặt OpenSSH server
 
 - Bỏ qua phần chọn **Featured Server Snaps**, chờ quá trình cài đặt hoàn tất rồi chọn **Reboot Now**.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/3130b7a9-0ef6-410d-b308-1062c39bf157" />
 
 Cài đặt Ubuntu Server hoàn tất
 
@@ -238,6 +244,8 @@ Cài đặt Ubuntu Server hoàn tất
 ip a
 ```
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/a0affa15-aaf0-45fa-b208-7f94fc19a476" />
+
 Đăng nhập Ubuntu và xem địa chỉ IP
 
 ### 3.2. Kết nối SSH từ CMD của Windows
@@ -250,7 +258,10 @@ ip a
 ssh tai@192.168.x.x
 ```
 
+
 - Gõ `yes` khi được hỏi xác nhận fingerprint, sau đó nhập mật khẩu.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/c981d9c2-14be-4612-9f6b-e720028da51a" />
 
 Kết nối SSH tới máy ảo bằng CMD
 
@@ -260,15 +271,12 @@ Kết nối SSH tới máy ảo bằng CMD
 
 ```bash
 sudo apt update && sudo apt upgrade -y
-```
 
-```bash
 sudo timedatectl set-timezone Asia/Ho_Chi_Minh
-```
-
-```bash
 timedatectl
 ```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/b6e25fd1-4b2a-455c-b3f9-1937baf0798a" />
 
 Cập nhật hệ thống và đặt múi giờ Việt Nam
 
@@ -280,19 +288,15 @@ Cập nhật hệ thống và đặt múi giờ Việt Nam
 
 ```bash
 sudo apt install -y ca-certificates curl gnupg
-```
 
-```bash
 sudo install -m 0755 -d /etc/apt/keyrings
-```
 
-```bash
 sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
-```
 
-```bash
 sudo chmod a+r /etc/apt/keyrings/docker.asc
 ```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/18ee5a49-a21a-4253-a213-414818474cf6" />
 
 Thêm khóa GPG của Docker
 
@@ -300,11 +304,11 @@ Thêm khóa GPG của Docker
 
 ```bash
 echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}") stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-```
 
-```bash
 sudo apt update
 ```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/a18fb78b-828b-4b59-9bac-53bd56a14f91" />
 
 Thêm repository Docker vào hệ thống
 
@@ -314,21 +318,21 @@ Thêm repository Docker vào hệ thống
 sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/cc6ea982-cf01-4f17-8c20-8bc304a85b1c" />
+
 Cài đặt Docker Engine và Docker Compose
 
 ### 4.4. Cho phép chạy Docker không cần sudo
 
 ```bash
 sudo systemctl enable --now docker
-```
 
-```bash
 sudo usermod -aG docker $USER
-```
 
-```bash
 newgrp docker
 ```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/5a773666-b7b6-451b-87b2-1232826f4376" />
 
 Thêm người dùng vào nhóm docker
 
@@ -336,19 +340,16 @@ Thêm người dùng vào nhóm docker
 
 ```bash
 docker --version
-```
 
-```bash
 docker compose version
-```
 
-```bash
 docker run hello-world
 ```
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/929b9991-17e9-40fd-a26c-ec98b6041fd1" />
+
 Kiểm tra phiên bản Docker và Docker Compose
 
-Chạy container hello-world thành công
 
 ---
 
@@ -356,57 +357,45 @@ Chạy container hello-world thành công
 
 ```bash
 cd ~
-```
 
-```bash
 mkdir -p BTL_Web_HoangVanTai_K235480106062
-```
 
-```bash
 cd BTL_Web_HoangVanTai_K235480106062
-```
 
-```bash
 mkdir -p images nginx/conf.d nginx/html/web1 nginx/html/web2 nodered/data mariadb/data
-```
 
-```bash
 sudo apt install -y tree
-```
 
-```bash
 tree
 ```
 
 Cấu trúc thư mục dự án
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/8945b71a-5d89-44d7-bc69-0614d4373bfc" />
+
 ---
 
 ## Bước 6. Tạo Cloudflare Tunnel và lấy token
 
-- Truy cập `https://one.dash.cloudflare.com` (Cloudflare Zero Trust), tạo tài khoản Zero Trust và chọn gói **Free** nếu được yêu cầu.
-
-Truy cập Cloudflare Zero Trust
-
 - Vào **Networks → Tunnels** (hoặc **Access → Tunnels**), bấm **Create a tunnel**.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/b40a2fbb-a499-4e38-b41b-b85983c1d84c" />
 
 Tạo tunnel mới trong Cloudflare Zero Trust
 
-- Chọn loại **Cloudflared**, đặt tên tunnel là `tunnel-hoangvantai-k235480106062`, bấm **Save tunnel**.
+- Chọn loại **Cloudflared**, đặt tên tunnel là `tunnel-hoangvantai-k235480106062`.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/05010505-a070-4670-b5bc-34206190b241" />
 
 Đặt tên cho Cloudflare Tunnel
 
 - Ở phần **Install and run connectors**, chọn môi trường **Docker**. Cloudflare hiển thị lệnh có dạng:
 
-```
-docker run cloudflare/cloudflared:latest tunnel --no-autoupdate run --token eyJhIjoi....
-```
-
-- Sao chép đoạn **token** (chuỗi dài bắt đầu bằng `eyJ`) phía sau `--token`. Token này sẽ được dán trực tiếp vào file `docker-compose.yml` ở bước sau.
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/38a1579a-fe97-4c92-9c1d-ad55a6683f16" />
 
 Lấy token của Cloudflare Tunnel
 
-> Chưa bấm **Next** ở bước này, phần cấu hình Public Hostname sẽ làm sau khi các container đã chạy (Bước 11).
+
 
 ---
 
@@ -416,9 +405,7 @@ Tạo file bằng trình soạn thảo `nano`:
 
 ```bash
 cd ~/BTL_Web_HoangVanTai_K235480106062
-```
 
-```bash
 nano docker-compose.yml
 ```
 
@@ -478,7 +465,7 @@ services:
     image: cloudflare/cloudflared:latest
     container_name: cloudflared_k235480106062
     restart: unless-stopped
-    command: tunnel --no-autoupdate run --token <DÁN_TOKEN_CỦA_BẠN>
+    command: tunnel --no-autoupdate run --token eyJhIjoiYTExNzQ1YzI1OTY2MDk4Y2ExMGU3ZjM3NzBmOTFlYTAiLCJ0IjoiYzQwYzA0NTYtZjllNC00MzBkLTkzNTAtYjJlNGZjNDI3Zjc5IiwicyI6IllqSXdNVGMxTkRrdFlqZ3hZeTAwTkRrMkxUa3dNR1l0WlRZMFpXSmxZVFppTW1GaSJ9
     depends_on:
       - nginx
       - nodered
@@ -487,17 +474,19 @@ services:
 
 Lưu file: nhấn `Ctrl + O`, `Enter`, sau đó `Ctrl + X` để thoát.
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/bcffcb28-6f4c-42f6-a547-22b015a29651" />
+
 Soạn file docker-compose.yml bằng nano
 
 Kiểm tra nội dung file và cú pháp:
 
 ```bash
 cat docker-compose.yml
-```
 
-```bash
 docker compose config --quiet && echo "Cu phap hop le"
 ```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/4232d32b-4f8f-477b-a51e-ea0b6a268553" />
 
 Kiểm tra cú pháp file docker-compose.yml
 
@@ -540,6 +529,8 @@ server {
 }
 ```
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/aba2fe67-0095-4632-98fa-0c752360cb18" />
+
 Soạn file cấu hình Nginx cho web1
 
 ### 8.2. Cấu hình website số 2
@@ -564,6 +555,8 @@ server {
     }
 }
 ```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/cc6836f4-6980-4093-bb08-721b5e950693" />
 
 Soạn file cấu hình Nginx cho web2
 
@@ -635,6 +628,8 @@ nano nginx/html/web1/index.html
 </html>
 ```
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/21b5a0ac-7f31-4ab9-9f8f-e2d83928391d" />
+
 Soạn mã nguồn HTML cho website số 1
 
 ### 9.2. Website số 2 (phiên bản của Bài tập 1)
@@ -695,6 +690,8 @@ nano nginx/html/web2/index.html
 </html>
 ```
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/a70ef015-bb41-42ef-88a0-c2fbe149bf4a" />
+
 Soạn mã nguồn HTML cho website số 2
 
 ---
@@ -709,19 +706,22 @@ Container Node-RED chạy bằng user có UID 1000 nên cần cấp quyền cho 
 sudo chown -R 1000:1000 nodered/data
 ```
 
-Phân quyền thư mục dữ liệu Node-RED
+
 
 ### 10.2. Tải image và chạy container
 
 ```bash
 docker compose pull
 ```
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f677dad9-a4df-4059-8e4c-b0b4ea327c37" />
 
 Tải các image Docker về máy
 
 ```bash
 docker compose up -d
 ```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/dea3a58b-b7f5-4063-81a0-149d0dbaebc9" />
 
 Khởi chạy các container bằng docker compose up
 
@@ -731,6 +731,8 @@ Khởi chạy các container bằng docker compose up
 docker compose ps
 ```
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/0ee3b641-1497-4fbb-a069-c20256e7304c" />
+
 Trạng thái các container đang chạy
 
 ### 10.4. Kiểm tra log của cloudflared
@@ -739,7 +741,10 @@ Trạng thái các container đang chạy
 docker compose logs cloudflared --tail 20
 ```
 
+
 - Log cần xuất hiện dòng **Registered tunnel connection**, chứng tỏ tunnel đã kết nối thành công tới Cloudflare.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d0353ddd-4105-468b-a072-57e8cbfbf540" />
 
 Log cloudflared kết nối tunnel thành công
 
@@ -747,15 +752,13 @@ Log cloudflared kết nối tunnel thành công
 
 ```bash
 docker compose exec nginx nginx -t
-```
 
-```bash
 curl -H "Host: web1.vantaik59.click" http://localhost
-```
 
-```bash
 curl -H "Host: web2.vantaik59.click" http://localhost
 ```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/a482216a-7d12-4321-ad9c-d71544746cd9" />
 
 Kiểm tra cấu hình Nginx và truy cập nội bộ bằng curl
 
@@ -777,13 +780,23 @@ Tunnel hiển thị trạng thái Connected
 
   - Subdomain `pma`, Domain `vantaik59.click`, Service Type `HTTP`, URL `phpmyadmin:80`.
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d6faed12-35ba-47f7-9bc4-724cbc78dded" />
+
 Thêm Public Hostname cho web1
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/1de21de2-d329-43c5-8623-0d5749f6b8f0" />
 
 Thêm Public Hostname cho web2
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/c5371da3-439f-4415-929a-9f57c1079555" />
+
 Thêm Public Hostname cho Node-RED
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/64ff3d54-de57-495e-87a4-36ed0dd2755e" />
+
 Thêm Public Hostname cho phpMyAdmin
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/a54848de-9e11-46db-bc1c-c3af357d3386" />
 
 Danh sách Public Hostname của tunnel
 
@@ -799,11 +812,15 @@ Các bản ghi DNS CNAME được tạo tự động
 
 - Mở trình duyệt, truy cập `https://web1.vantaik59.click`.
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/810afff6-2115-4e53-896a-9849726bbc52" />
+
 Website số 1 chạy trên tên miền web1.vantaik59.click
 
 ### 12.2. Website số 2
 
 - Truy cập `https://web2.vantaik59.click`.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/e4e064d4-56fc-4887-bdca-2b380a1ba5c3" />
 
 Website số 2 chạy trên tên miền web2.vantaik59.click
 
@@ -811,15 +828,22 @@ Website số 2 chạy trên tên miền web2.vantaik59.click
 
 - Truy cập `https://nodered.vantaik59.click`.
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/4e959463-d323-47d2-8e85-963c91455c94" />
+
 Giao diện Node-RED trên tên miền nodered.vantaik59.click
 
 ### 12.4. phpMyAdmin
 
 - Truy cập `https://pma.vantaik59.click`, đăng nhập với tài khoản `root` và mật khẩu `Tai_K59_2026`.
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/36bbdd4b-1cfe-44b4-8d2b-4242abb25853" />
+
 Trang đăng nhập phpMyAdmin trên tên miền pma.vantaik59.click
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d5a58e24-92b3-4144-99f2-7385a31622fd" />
+
 Giao diện phpMyAdmin sau khi đăng nhập và thấy database btl_web
+
 
 ---
 
@@ -887,7 +911,6 @@ Giao diện phpMyAdmin sau khi đăng nhập và thấy database btl_web
 
 # BÀI TẬP 2: XÂY DỰNG VÀ TÍCH HỢP DỊCH VỤ API
 
-> Bài tập 2 kế thừa toàn bộ hạ tầng của Bài tập 1 (các container vẫn đang chạy).
 
 ## Bước 1. Kiểm tra hạ tầng kế thừa từ Bài tập 1
 
@@ -898,8 +921,6 @@ cd ~/BTL_Web_HoangVanTai_K235480106062
 ```bash
 docker compose ps
 ```
-
-Hạ tầng Bài tập 1 vẫn đang hoạt động
 
 ---
 
@@ -949,6 +970,8 @@ Hạ tầng Bài tập 1 vẫn đang hoạt động
 
 - Truy cập `https://nodered.vantaik59.click` (hoặc `http://IP-máy-ảo:1880`).
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/52b631b3-1bfe-4297-8b1d-d47eee8e7429" />
+
 Mở giao diện lập trình Node-RED
 
 ### 3.2. Kéo thả node `http in`
@@ -962,6 +985,8 @@ Mở giao diện lập trình Node-RED
   - URL: `/api/dssv`
 
   - Name: `GET /api/dssv`
+
+<img width="1907" height="1078" alt="image" src="https://github.com/user-attachments/assets/998cdef8-cdeb-498a-8e12-2b26d79842fc" />
 
 Cấu hình node http in
 
@@ -1013,6 +1038,8 @@ msg.payload = {
 return msg;
 ```
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/af4ba5e0-2a34-4a3c-9e5b-bcf8350042fb" />
+
 Cấu hình node function với thuật toán xử lý dữ liệu
 
 ### 3.4. Kéo thả node `http response`
@@ -1021,7 +1048,7 @@ Cấu hình node function với thuật toán xử lý dữ liệu
 
   - Status code: `200`
 
-  - Headers: bấm **add**, đặt Name = `Content-Type`, Value = `application/json; charset=utf-8`
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/cd286ef1-ac68-44d2-9955-a2fbba84f378" />
 
 Cấu hình node http response
 
@@ -1033,9 +1060,11 @@ Cấu hình node http response
 
 Flow hoàn chỉnh http in - function - http response
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/a8fb4f13-9784-46d0-99f1-d0ab3bacbd30" />
+
 Deploy flow thành công
 
-### 3.6. (Tùy chọn) Nhập nhanh flow bằng JSON
+### 3.6. Nhập nhanh flow bằng JSON
 
 - Nếu muốn nhập nhanh, vào menu **☰ → Import**, dán đoạn JSON dưới đây, bấm **Import** rồi **Deploy**:
 
@@ -1099,11 +1128,11 @@ Deploy flow thành công
 
 ```bash
 curl http://localhost:1880/api/dssv
-```
 
-```bash
 curl "http://localhost:1880/api/dssv?sort=asc&min=100"
 ```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/171923f8-ff96-4d98-aef3-16afc5fb88be" />
 
 Kiểm thử API Node-RED bằng curl
 
@@ -1145,17 +1174,19 @@ server {
 }
 ```
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/9480e5fc-4010-47ff-a9aa-66af8295544f" />
+
 Cấu hình Nginx reverse proxy cho API
 
 ### 5.2. Kiểm tra cú pháp và nạp lại cấu hình
 
 ```bash
 docker compose exec nginx nginx -t
-```
 
-```bash
 docker compose exec nginx nginx -s reload
 ```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/edfc5bb3-bea4-4b4a-b632-03193bccd1ab" />
 
 Kiểm tra và nạp lại cấu hình Nginx
 
@@ -1164,6 +1195,8 @@ Kiểm tra và nạp lại cấu hình Nginx
 ```bash
 curl -H "Host: web2.vantaik59.click" http://localhost/api/dssv
 ```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/30c35eff-5115-4f78-85d3-a92d5cb63b8a" />
 
 Kiểm thử API đi qua Nginx reverse proxy
 
@@ -1334,6 +1367,8 @@ Thay toàn bộ nội dung bằng mã sau:
 </html>
 ```
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/211ffa24-6774-422a-99ed-1aecca33989e" />
+
 Soạn mã nguồn HTML và JavaScript gọi API
 
 > File HTML được Nginx đọc trực tiếp từ thư mục gắn vào container nên **không cần khởi động lại** container, chỉ cần tải lại trang (Ctrl + F5).
@@ -1346,9 +1381,13 @@ Soạn mã nguồn HTML và JavaScript gọi API
 
 - Truy cập `https://web2.vantaik59.click/api/dssv` để xem dữ liệu JSON.
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/322c34ea-bd5b-410d-a72d-46f472e89c1c" />
+
 Kết quả JSON của API trên tên miền thật
 
 - Truy cập `https://web2.vantaik59.click/api/dssv?sort=asc&min=100` để kiểm tra các tham số.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/4f281b8f-92f1-4257-8f52-89e37d03198c" />
 
 Kết quả JSON của API khi truyền tham số sort và min
 
@@ -1356,9 +1395,14 @@ Kết quả JSON của API khi truyền tham số sort và min
 
 - Truy cập `https://web2.vantaik59.click`, nhấn **Ctrl + F5** để tải lại trang.
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/72c7dbeb-75dd-46a0-b77a-9f7ff2a86fe5" />
+
 Website số 2 hiển thị dữ liệu lấy từ API
 
 - Chọn **Số tiền tăng dần**, nhập tiền tối thiểu `100`, bấm **Gọi API** để thử các tham số.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/5c085ca0-3764-4946-bc1f-e580537c3ebc" />
+
 
 Website số 2 hiển thị dữ liệu sau khi lọc và sắp xếp tăng dần
 
@@ -1366,9 +1410,9 @@ Website số 2 hiển thị dữ liệu sau khi lọc và sắp xếp tăng dầ
 
 - Nhấn **F12**, mở tab **Network**, tải lại trang và chọn request `dssv?...`: trạng thái phải là **200**.
 
-Tab Network hiển thị request API trạng thái 200
-
 - Mở tab **Console**: không có thông báo lỗi CORS hoặc Mixed Content.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/20ed3e28-f613-4a4a-8289-46eb880415e6" />
 
 Tab Console không có lỗi CORS và Mixed Content
 
@@ -1377,6 +1421,7 @@ Tab Console không có lỗi CORS và Mixed Content
 ```bash
 docker compose exec nginx tail -n 10 /var/log/nginx/web2.access.log
 ```
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/617acd3a-9976-4220-a479-1b14937996d5" />
 
 Log truy cập Nginx ghi nhận request tới API
 
@@ -1445,5 +1490,3 @@ Log truy cập Nginx ghi nhận request tới API
 ## KẾT LUẬN CHUNG
 
 Qua bài tập lớn, em đã hoàn thành việc xây dựng hạ tầng máy chủ trên máy ảo Linux bằng VMware, triển khai các dịch vụ bằng Docker Compose, công khai website ra Internet bằng Cloudflare Tunnel với tên miền thật `vantaik59.click`, đồng thời xây dựng và tích hợp thành công dịch vụ API bằng Node-RED với giao diện Frontend sử dụng `fetch`.
-
-**Sinh viên thực hiện:** Hoàng Văn Tài – K235480106062 – Lớp K59.KTP
